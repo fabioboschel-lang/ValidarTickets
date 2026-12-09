@@ -91,3 +91,7 @@ body {
   outline: 2px solid #fff;
   outline-offset: 3px;
 }
+
+#scanner-status[data-result="valid"] { color: #16803d; font-weight: 700; }
+#scanner-status[data-result="invalid"] { color: #dc2626; font-weight: 700; }
+#scanner-status[data-result="error"] { color: #a16207; font-weight: 700; }
